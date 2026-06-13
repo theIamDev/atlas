@@ -1,0 +1,14 @@
+{
+  "extends": "next/core-web-vitals",
+  "overrides": [
+    {
+      "files": ["*.ts", "*.tsx", "*.js", "*.jsx"],
+      "rules": {
+        "react-hooks/exhaustive-deps": "off",
+        "react/jsx-key": "off",
+        "import/no-anonymous-default-export": "off",
+        "@next/next/no-img-element": "off"
+      }
+    }
+  ]
+}
